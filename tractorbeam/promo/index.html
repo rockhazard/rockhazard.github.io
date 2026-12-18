@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#051632">
+  <title>Tractor Beam — Escape from ACME! | ACME Atomics</title>
+  <link rel="icon" href="../assets/icon.svg">
+  <link rel="stylesheet" href="atomic.css">
+  <script src="gallery.min.js" defer></script>
+</head>
+<body>
+<header id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="ACME Atomics home">
+      <svg aria-hidden="true" viewBox="0 0 64 60" width="56" height="54">
+        <g fill="none" stroke="currentColor" stroke-width="2.4">
+          <ellipse cx="32" cy="30" rx="30" ry="10"/>
+          <ellipse cx="32" cy="30" rx="30" ry="10" transform="rotate(60 32 30)"/>
+          <ellipse cx="32" cy="30" rx="30" ry="10" transform="rotate(-60 32 30)"/>
+        </g>
+        <circle cx="32" cy="30" r="5.6" fill="#ff4b32"/><circle cx="7" cy="24" r="3.4" fill="#ffc529"/>
+      </svg>
+      <span>ACME <em>Atomics</em></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#story">The story</a>
+      <a href="#screens">Screenshots</a>
+      <a href="#extras">Souvenirs</a>
+    </nav>
+    <a class="fly" href="../output/pdf/tractor-beam-flyer.pdf">Get the flyer</a>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-label="Tractor Beam game">
+    <div class="cover">
+      <h1><img src="../assets/title.png" alt="Tractor Beam — Escape from ACME" width="1672" height="941"></h1>
+      <div class="pitch">
+        <p>Half human. Half machine.<br><strong>All out of warranty!</strong></p>
+        <a class="action" href="../">Play now!</a>
+        <small>8-bit platformer &nbsp; / &nbsp; Keyboard + mouse</small>
+      </div>
+    </div>
+  </section>
+  <div class="slogan"><span>It’s atomic! What could possibly go wrong?</span></div>
+  <section class="paper" id="story">
+    <div class="wrap story">
+      <a href="../assets/poster.png" class="poster" aria-label="View full-size movie poster">
+        <img src="../assets/poster.png" alt="A red-suited cyborg pulls an ACME agent clean out of his shoes." width="971" height="1619">
+      </a>
+      <article>
+        <p class="kicker">A word from our sponsor &nbsp; / &nbsp; June 1959</p>
+        <h2>“I only asked for<br>a sandwich!”</h2>
+        <p>Good afternoon, homemakers! At twelve noon, the boys at ACME Labs fitted you with our sensational new <strong>Atomic Tractor Arm.</strong> One little twitch was all it took to fetch a ham on rye.</p>
+        <p>At 12:01 the entire delicatessen came through the wall.</p>
+        <p>Was the pickle still on the plate? It was! <strong>Friends, that’s ACME precision!</strong></p>
+        <p>You made for the opening. Six men from Returns gave chase. You hooked the first by his necktie and bowled him into the other five. His shoes are still circling the building.</p>
+        <p>Now you’re bound for Rocket Row by way of Orbital Heights! Our silver getaway rocket comes with an atomic motor, an atomic brake and, for your convenience, <em>one button for both.</em></p>
+        <p>They’ve even given me an atomic microphone. I switched it off ten minutes ago. I’ve cut the cord. <em>You can still hear me, can’t you?</em> Just think of the savings!</p>
+        <aside>“I can see my house from here.”<span>I am still at my desk. Buy ACME Atomics today!</span></aside>
+      </article>
+    </div>
+  </section>
+  <section id="screens">
+    <div class="wrap">
+      <p class="kicker">ACME newsreel &nbsp; / &nbsp; Actual game screens</p>
+      <h2>See the miracle in action!</h2>
+      <div class="projector">
+        <button id="preview" aria-label="Enlarge screenshot">
+          <img id="still" src="screenshots/07-agent-grab.png" alt="Pearl hoists an agent over Orbital Heights." width="2048" height="1152">
+          <span>Enlarge</span>
+        </button>
+        <div class="commentary">
+          <div id="caption" aria-live="polite">
+            <span id="count">07 / 12</span>
+            <h3 id="headline">A lift for the working man!</h3>
+            <p id="voice">Hold the left mouse button and drag an agent skyward. He hasn’t had a raise in years.</p>
+          </div>
+          <div class="transport"><button data-move="-1">Previous</button><button data-move="1">Next</button></div>
+        </div>
+      </div>
+      <div class="reel" aria-label="Select a screenshot"></div>
+      <noscript><a href="overview.png">View all twelve game screens</a></noscript>
+    </div>
+  </section>
+  <section id="extras" class="paper">
+    <div class="wrap">
+      <p class="kicker">The ACME souvenir counter</p>
+      <h2>Take a little fallout home!</h2>
+      <p class="gift">For the first time ever, absolutely free with every evacuation!</p>
+      <div class="prints">
+        <a href="../output/pdf/tractor-beam-flyer.pdf"><img loading="lazy" src="flyer.png" alt="Both sides of our sales circular are in the PDF.">Two-sided flyer <small>PDF</small></a>
+        <a href="../assets/branding.png"><img loading="lazy" src="../assets/branding.png" alt="Poster, character portraits, game art and Toast-O-Matic advertisement.">Art department sheet <small>PNG</small></a>
+        <a href="overview.png"><img loading="lazy" src="highlights.png" alt="Highlights from the screenshot collection.">All 12 screenshots <small>PNG sheet</small></a>
+      </div>
+      <p class="gift">Also available from our <a href="../assets/poster.png">poster department</a> and <a href="highlights.png">six-picture highlights reel</a>.</p>
+    </div>
+  </section>
+  <footer>
+    <div class="wrap end">
+      <img src="../assets/icon.svg" alt="" width="80" height="80">
+      <div><h2>Buy now. While it’s now.</h2><p>That concludes our broadcast. If you can still hear me, kindly send a ladder.</p></div>
+      <a class="action" href="../">Play now!</a>
+    </div>
+  </footer>
+</main>
+<dialog aria-label="Full-size game screenshots">
+  <img id="large" alt="">
+  <div class="transport"><button data-move="-1">Previous</button><button id="dismiss">Close</button><button data-move="1">Next</button></div>
+</dialog>
+</body>
+</html>

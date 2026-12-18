@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#040f29">
+<title>Tractor Beam — Escape from ACME</title>
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game" aria-label="Tractor Beam — Escape from ACME">
+  <canvas width="512" height="288" id="stage" aria-label="Escape ACME by moving right toward the rocket. Open How to Play for controls."></canvas>
+  <section id="title" aria-label="Title menu">
+    <img src="assets/title.png" alt="Tractor Beam — Escape from ACME">
+    <div id="stars" aria-hidden="true"></div>
+    <nav id="menu">
+      <button data-action="play" class="selected">Play</button>
+      <button data-action="settings">Settings</button>
+      <button data-action="help">How to play</button>
+    </nav>
+  </section>
+  <div id="tools">
+    <button id="pause" aria-label="Pause" title="Pause (Esc)" hidden><svg viewBox="0 0 24 24"><path d="M5 4h5v16H5zm9 0h5v16h-5z"/></svg></button>
+    <button id="audio" aria-label="Mute sound" title="Mute sound"><svg viewBox="0 0 24 24"><path d="M2 9h4l6-5v16l-6-5H2z"/><path id="waves" d="M15 8q4 4 0 8m3-11q7 7 0 14" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+    <button id="full" aria-label="Fullscreen" title="Fullscreen"><svg viewBox="0 0 24 24"><path d="M3 10V3h7M14 3h7v7M21 14v7h-7M10 21H3v-7" stroke="currentColor" stroke-width="3" fill="none"/></svg></button>
+  </div>
+  <dialog id="panel"></dialog>
+</main>
+<img src="assets/branding.png" alt="" hidden id="sheet">
+<script src="tractorbeam.min.js"></script>
+</body>
+</html>

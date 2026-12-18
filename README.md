@@ -4,6 +4,15 @@
 
 ## Projects
 
+### >> [Play Tractor Beam — Escape from ACME!](https://rockhazard.github.io/tractorbeam/)
+
+[![A cyborg reels in an ACME agent above the atomic skyline](tractorbeam/cover.jpg)](https://rockhazard.github.io/tractorbeam/)
+
+Half human. Half machine. All out of warranty! Swing across rooftops, fling ACME agents and catch the last rocket out of town in this 8-bit platformer. Play in a desktop browser with a keyboard and mouse.
+
+#### [Visit ACME Atomics](https://rockhazard.github.io/tractorbeam/promo/) · [Get the flyer (PDF)](https://rockhazard.github.io/tractorbeam/output/pdf/tractor-beam-flyer.pdf)
+
+---
 ### >> [rwal](https://github.com/rockhazard/rwal/)
 
 ![Dual Monitors](images/dual-monitor-setup-_thumb.jpg)
